@@ -1,0 +1,11 @@
+{
+  "name": "trackpro-marketing-pilot",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "check": "node --check dist/help.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
